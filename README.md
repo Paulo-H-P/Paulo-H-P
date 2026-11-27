@@ -35,7 +35,7 @@ Plataforma **gratuita e em português** que transforma documentação (história
 
 `BDD / Gherkin` `LLMs` `Playwright` `Cypress` `TypeScript`
 
-[![Abrir QA AI Assistant](https://img.shields.io/badge/Abrir%20o%20projeto-QA%20AI%20Assistant-2C9CDB?style=for-the-badge&logo=rocket&logoColor=white)](https://qa-assistant-frontend.onrender.com)
+[![Abrir QA AI Assistant](https://img.shields.io/badge/Abrir%20o%20projeto-QA%20AI%20Assistant-2C9CDB?style=for-the-badge&logo=rocket&logoColor=white)](https://qa-assistant-frontend.onrender.com/login)
 
 </td>
     <td width="50%" valign="top">
@@ -45,7 +45,7 @@ Plataforma para **organizar fluxos de trabalho e dar visibilidade aos processos*
 
 `Workflow` `SLA` `Automação` `SaaS`
 
-[![Abrir ProcessHub](https://img.shields.io/badge/Abrir%20o%20projeto-ProcessHub-8A2BE2?style=for-the-badge&logo=rocket&logoColor=white)](https://processhub-app.onrender.com)
+[![Abrir ProcessHub](https://img.shields.io/badge/Abrir%20o%20projeto-ProcessHub-8A2BE2?style=for-the-badge&logo=rocket&logoColor=white)](https://processhub-app.onrender.com/login)
 
 </td>
   </tr>
