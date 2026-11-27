@@ -42,6 +42,8 @@ Plataforma **gratuita e em português** que transforma documentação (história
 </td>
     <td width="50%" valign="top">
 
+<p align="center"><img src="processhub-logo.svg" width="260" alt="ProcessHub" /></p>
+
 ### 🗂️ ProcessHub
 Plataforma para **organizar fluxos de trabalho e dar visibilidade aos processos**: cada etapa tem um responsável, todo o histórico fica registrado e a equipe acompanha a demanda de ponta a ponta. Tem regras de aprovação sem programação, **SLA com dias úteis e feriados**, solicitações públicas sem login e uma visão geral animada em **pixel art**. Está em **beta**, buscando testadores.
 
