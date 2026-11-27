@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Paulo%20Pinheiro&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=QA%20Engineer%20%7C%20Test%20Automation%20%7C%20AI%20for%20Software%20Testing&descAlignY=60&descSize=18" alt="Paulo Pinheiro - QA Engineer" />
 
 <a href="https://www.linkedin.com/in/paulohpinheiro">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=2C9CDB&center=true&vCenter=true&width=640&lines=Quality+is+not+an+act%2C+it+is+a+habit.;Cypress+%C2%B7+Playwright+%C2%B7+Postman+%C2%B7+k6;Criador+do+QA+AI+Assistant+e+do+ProcessHub+%F0%9F%9A%80;Dispon%C3%ADvel+para+novas+oportunidades+%F0%9F%92%99" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=2C9CDB&center=true&vCenter=true&width=640&lines=Quality+is+not+an+act%2C+it+is+a+habit.;Cypress+%C2%B7+Playwright+%C2%B7+Postman+%C2%B7+k6;Criador+do+QA+AI+Assistant+e+do+ProcessHub+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -96,7 +96,7 @@ Plataforma para **organizar fluxos de trabalho e dar visibilidade aos processos*
 <div align="center">
 
 ### 🤝 Vamos conversar?
-Estou aberto a oportunidades em **QA / Automação de Testes**. Me chame no [LinkedIn](https://www.linkedin.com/in/paulohpinheiro) ou por e-mail.
+Gosto de trocar ideias sobre **QA, automação de testes e IA**. Me chame no [LinkedIn](https://www.linkedin.com/in/paulohpinheiro) ou por e-mail.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" alt="footer" />
 
