@@ -30,6 +30,8 @@ Hoje trabalho na **WTT Tecnologia e Consultoria** como Analista de Requisitos e 
   <tr>
     <td width="50%" valign="top">
 
+<p align="center"><img src="qa-ai-assistant-logo.svg" width="260" alt="QA AI Assistant" /></p>
+
 ### 🤖 QA AI Assistant
 Plataforma **gratuita e em português** que transforma documentação (história de usuário, regra de negócio, até uma ata de reunião) em **cenários BDD e casos de teste**, mostra quais regras ficaram sem cobertura e gera uma base de automação em **Playwright**. Também recebe resultados do **Cypress** e permite executar testes manuais com evidências e gerenciar bugs.
 
